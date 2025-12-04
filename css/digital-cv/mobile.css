@@ -1,0 +1,34 @@
+@media only screen and (max-width: 576px) {
+    .nav-tab {
+        border: none !important;
+        justify-content: start;
+        height: 2rem;
+    }
+    .nav-container {
+        border: none;
+    }
+
+    .award .item {
+        border-right: none !important;
+        border-bottom: 1px solid var(--award-border-color);
+        padding-bottom: 1rem;
+    }
+    .award .row {
+        border: none !important;
+    }
+    .award .separator {
+        display: none !important;
+    }
+    .info .row {
+        grid-template-columns: 1fr !important;
+    }
+    .project-row {
+        grid-template-columns: 1fr !important;
+    }
+    .content-item {
+        font-size: 1rem;
+    }
+    footer a span {
+        display: none;
+    }
+}

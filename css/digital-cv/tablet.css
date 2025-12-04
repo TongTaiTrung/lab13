@@ -1,0 +1,19 @@
+@media only screen and (max-width: 768px) {
+    .s > div {
+        margin: 3rem !important;
+    }
+    .s1 > div {
+        width: 100% !important;
+    }
+    .info-card {
+        min-width: fit-content;
+    }
+    .award .item {
+        display: flex !important;
+        flex-direction: column;
+        gap: 0 !important;
+    }
+    .award .title {
+        font-size: 14px;
+    }
+}
